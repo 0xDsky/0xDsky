@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Unofficial design concept for The Crafty Cookie, Mount Nebo, West Virginia. Custom cakes and sugar cookies, ordered through Bakesy.">
+<title>The Crafty Cookie — Mount Nebo, WV · Unofficial Design Concept</title>
+<style>
+:root{
+  --cream:#fff6e8;--paper:#fffaf0;--ink:#2b1a12;--cocoa:#5a3421;--pine:#17453a;--pine2:#0f332a;
+  --cherry:#c73e2e;--butter:#f2b33d;--blush:#f6c9b8;--sage:#b9cfc0;--line:#e7d3b8;
+  --serif:Georgia,'Iowan Old Style','Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --shadow:0 18px 45px rgba(69,38,18,.16);--r:22px;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--cherry);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+.disclaimer{background:var(--ink);color:#ffe9c9;text-align:center;font-size:.82rem;letter-spacing:.02em;padding:.55rem 1rem}
+.disclaimer strong{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(255,246,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:1.12rem;line-height:1.1}
+.brand small{display:block;white-space:nowrap;font-family:var(--sans);font-weight:600;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cocoa)}
+.mark{width:44px;height:44px;flex:0 0 auto}
+.links{display:flex;gap:1.4rem;align-items:center;font-weight:600;font-size:.94rem}
+.links a{text-decoration:none}.links a:hover{color:var(--cherry)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--cherry);color:#fff;text-decoration:none;font-weight:700;
+  padding:.85rem 1.35rem;border-radius:999px;border:2px solid var(--cherry);transition:.2s;box-shadow:0 8px 20px rgba(199,62,46,.28)}
+.btn:hover{background:#a93224;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--pine);border-color:var(--pine);box-shadow:none}
+.btn.ghost:hover{background:var(--pine);color:#fff}
+.btn.small{padding:.55rem 1rem;font-size:.9rem}
+/* HERO */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(700px 420px at 88% -10%,#f8d9a8 0,transparent 60%),
+  radial-gradient(560px 380px at -10% 110%,#f3c6ae 0,transparent 55%),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:3rem;align-items:center;padding:4.2rem 0 3.6rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--pine)}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--cherry)}
+h1{font-family:var(--serif);font-size:clamp(3rem,7.2vw,5.6rem);line-height:.98;margin:.7rem 0 1.1rem;letter-spacing:-.015em}
+h1 em{color:var(--cherry);font-style:italic}
+h1 .thin{display:block;font-size:.42em;font-weight:400;letter-spacing:.04em;color:var(--cocoa);margin-top:.55rem}
+.lede{font-size:1.16rem;max-width:34rem;color:#4a3222}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.7rem 0 1.2rem}
+.hero-note{font-size:.9rem;color:var(--cocoa)}
+.award{display:flex;gap:.9rem;align-items:center;background:var(--paper);border:1.5px dashed #d9a05b;border-radius:16px;padding:.9rem 1.1rem;max-width:34rem;margin-top:1.4rem}
+.award b{font-family:var(--serif)}
+.award span{font-size:.9rem;color:var(--cocoa)}
+.medal{font-size:1.7rem;line-height:1}
+.hero-art{position:relative}
+.plate{background:var(--pine);border-radius:34px;padding:1.6rem;box-shadow:var(--shadow);transform:rotate(1.5deg)}
+.plate-inner{background:var(--paper);border-radius:24px;padding:1.2rem;border:2px dashed var(--line)}
+.sticker{position:absolute;z-index:3;background:var(--butter);color:var(--ink);font-weight:800;border-radius:999px;padding:.55rem 1rem;
+  box-shadow:var(--shadow);transform:rotate(-6deg);font-size:.9rem;border:2px solid var(--ink)}
+.sticker.s1{top:-14px;left:-8px}.sticker.s2{bottom:26px;right:-10px;background:#fff;transform:rotate(5deg)}
+.marquee{background:var(--pine);color:#ffe9c9;overflow:hidden;padding:.7rem 0;font-family:var(--serif);font-style:italic}
+.marquee-track{display:flex;gap:2.6rem;width:max-content;animation:slide 30s linear infinite;white-space:nowrap}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:4.4rem 0}
+h2{font-family:var(--serif);font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.08;margin:.5rem 0 .8rem}
+h2 em{color:var(--cherry)}
+.sub{max-width:42rem;color:#4a3222;font-size:1.05rem}
+/* MENU */
+.tabs{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.8rem 0 1.4rem}
+.tab{font:inherit;font-weight:700;cursor:pointer;background:#fff;border:2px solid var(--line);color:var(--cocoa);
+  padding:.55rem 1.1rem;border-radius:999px;transition:.18s}
+.tab:hover{border-color:var(--butter)}
+.tab[aria-selected="true"]{background:var(--pine);border-color:var(--pine);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r);padding:1.35rem;display:flex;flex-direction:column;gap:.45rem;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dcb98a}
+.card .tag{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cherry)}
+.card h3{font-family:var(--serif);font-size:1.28rem;margin:0;line-height:1.2}
+.card p{margin:0;color:#5b4230;font-size:.95rem;flex:1}
+.price{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;border-top:1.5px dashed var(--line);padding-top:.8rem;margin-top:.4rem}
+.price b{font-family:var(--serif);font-size:1.35rem;color:var(--pine)}
+.price a{font-weight:700;font-size:.9rem;color:var(--cherry);text-decoration:none}
+.price a:hover{text-decoration:underline}
+.fineprint{font-size:.88rem;color:var(--cocoa);margin-top:1.2rem}
+/* ESTIMATOR */
+.estimator{background:var(--pine2);color:#fdf3df;border-radius:34px;padding:2.6rem;display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;box-shadow:var(--shadow)}
+.estimator h2{color:#fff}.estimator .sub{color:#d8e6dc}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-weight:700;margin-bottom:.4rem;font-size:.95rem}
+.field select,.field input[type=number]{width:100%;font:inherit;padding:.75rem .9rem;border-radius:12px;border:2px solid #2c5a4c;background:#fff;color:var(--ink)}
+.check{display:flex;gap:.6rem;align-items:flex-start;margin:.7rem 0;cursor:pointer}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--butter)}
+.total-box{background:rgba(255,255,255,.07);border:1.5px dashed #7fa08f;border-radius:20px;padding:1.5rem;align-self:start}
+.total-box .rows{font-size:.95rem;display:grid;gap:.45rem}
+.total-box .rows div{display:flex;justify-content:space-between;gap:1rem}
+.grand{border-top:1px solid #7fa08f;margin-top:.9rem;padding-top:.9rem;font-family:var(--serif);font-size:1.6rem;display:flex;justify-content:space-between}
+.total-box p{font-size:.85rem;color:#c9dcd0}
+/* STEPS / POLICIES */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2rem}
+.step{background:#fff;border:1.5px solid var(--line);border-radius:var(--r);padding:1.4rem}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--butter);border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:1.15rem}
+.step h3{font-family:var(--serif);margin:.8rem 0 .35rem}
+.step p{margin:0;color:#5b4230;font-size:.95rem}
+.policy{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin-top:1.1rem}
+.policy .card{background:#fff}
+.policy ul{margin:.2rem 0 0;padding-left:1.15rem;color:#4a3222}
+.policy li{margin:.35rem 0}
+/* ABOUT */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+.about-art{background:var(--blush);border-radius:34px;padding:2rem;transform:rotate(-1.5deg);box-shadow:var(--shadow)}
+.quote{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.3;margin:1rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.chip{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.4rem .9rem;font-weight:600;font-size:.88rem}
+/* VISIT */
+.visit{background:var(--pine);color:#fdf3df;border-radius:34px;padding:2.8rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.visit h2{color:#fff}.visit p{color:#d8e6dc;max-width:32rem}
+.visit .btn{background:var(--butter);border-color:var(--butter);color:var(--ink)}
+.visit .btn:hover{background:#e09f28}
+.fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:1rem 1.2rem;margin-bottom:.7rem}
+.fact b{display:block;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--butter)}
+footer{padding:2.6rem 0 3rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--cocoa)}
+.foot{display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:flex-start}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+  .hero-grid,.estimator,.about,.visit{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}
+  .links a:not(.btn){display:none}
+  .hero-grid{padding-top:2.6rem}
+}
+@media(max-width:560px){
+  .btn.small{white-space:nowrap;padding:.55rem .85rem}
+  .brand{font-size:1rem}.brand small{font-size:.6rem}
+  .grid,.steps,.policy{grid-template-columns:1fr}
+  .estimator,.visit{padding:1.6rem}
+  .sticker.s2{right:2px}
+  section{padding:3rem 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="disclaimer"><strong>Unofficial design concept. Not affiliated with The Crafty Cookie.</strong> Ordering happens on the bakery&rsquo;s real Bakesy storefront.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="The Crafty Cookie, back to top">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#d99a55"/><circle cx="32" cy="32" r="29" fill="none" stroke="#2b1a12" stroke-width="3"/><circle cx="22" cy="24" r="4.5" fill="#4a2a16"/><circle cx="40" cy="20" r="3.6" fill="#4a2a16"/><circle cx="44" cy="38" r="4.8" fill="#4a2a16"/><circle cx="26" cy="42" r="3.8" fill="#4a2a16"/><circle cx="33" cy="31" r="3" fill="#4a2a16"/></svg>
+      <span>The Crafty Cookie<small>Mount Nebo · West Virginia</small></span>
+    </a>
+    <nav class="links" aria-label="Page sections">
+      <a href="#menu">Menu &amp; prices</a>
+      <a href="#cookies">Cookie estimator</a>
+      <a href="#ordering">How ordering works</a>
+      <a href="#about">About</a>
+      <a class="btn small" href="https://bakesy.shop/b/the-crafty-cookie" target="_blank" rel="noopener">Order on Bakesy ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Custom cakes &amp; sugar cookies</span>
+        <h1>Baked to be <em>looked at</em> first.<span class="thin">Then eaten, happily, in Mount Nebo, West Virginia.</span></h1>
+        <p class="lede">The Crafty Cookie is a sugar artist&rsquo;s kitchen for decorated cakes and customized sugar cookies &mdash; heart cakes, tiered celebration cakes, number and letter cookie cakes, bento boxes, and first-birthday smash cakes, all made to order for pickup.</p>
+        <div class="hero-cta">
+          <a class="btn" href="https://bakesy.shop/b/the-crafty-cookie" target="_blank" rel="noopener">Start an order on Bakesy ↗</a>
+          <a class="btn ghost" href="#menu">See menu &amp; prices</a>
+        </div>
+        <p class="hero-note">Pickup only &mdash; typically on Fridays. Not open Saturdays. No delivery.</p>
+        <div class="award">
+          <span class="medal" aria-hidden="true">🏅</span>
+          <div><b>Best of West Virginia 2025</b><br><span>Regional winner for Bakery in the Mountain Lakes region &mdash; WV Living readers&rsquo; vote.</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="sticker s1">Custom sugar cookies · $50 / dozen</span>
+        <div class="plate"><div class="plate-inner">
+          <svg viewBox="0 0 520 430" role="img" aria-label="Illustration of a decorated layer cake with a heart and cookies">
+            <rect x="30" y="30" width="460" height="370" rx="20" fill="#fdeeda"/>
+            <circle cx="105" cy="95" r="34" fill="#f2b33d"/><circle cx="430" cy="80" r="22" fill="#f6c9b8"/>
+            <path d="M60 330 Q160 285 260 330 T460 330 L460 400 L60 400 Z" fill="#b9cfc0"/>
+            <!-- stand -->
+            <rect x="150" y="330" width="220" height="14" rx="7" fill="#17453a"/>
+            <rect x="248" y="344" width="24" height="34" fill="#17453a"/>
+            <rect x="205" y="378" width="110" height="12" rx="6" fill="#17453a"/>
+            <!-- cake tiers -->
+            <rect x="165" y="252" width="190" height="80" rx="12" fill="#fff"/>
+            <path d="M165 264 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 32 0 q14 20 30 4 v-16 h-190 Z" fill="#c73e2e"/>
+            <rect x="190" y="182" width="140" height="72" rx="12" fill="#f6c9b8"/>
+            <path d="M190 194 q14 20 28 0 q14 20 28 0 q14 20 28 0 q14 20 28 0 q14 20 28 0 v-12 h-140 Z" fill="#fff"/>
+            <rect x="216" y="122" width="88" height="62" rx="12" fill="#fff"/>
+            <path d="M216 132 q11 17 22 0 q11 17 22 0 q11 17 22 0 q11 17 22 0 v-10 h-88 Z" fill="#f2b33d"/>
+            <!-- heart topper -->
+            <path d="M260 66 c-8-16-36-14-36 4 0 15 20 24 36 36 16-12 36-21 36-36 0-18-28-20-36-4Z" fill="#c73e2e" stroke="#2b1a12" stroke-width="3"/>
+            <rect x="257" y="104" width="6" height="20" fill="#2b1a12"/>
+            <!-- piping dots -->
+            <g fill="#17453a"><circle cx="200" cy="300" r="5"/><circle cx="235" cy="312" r="5"/><circle cx="270" cy="300" r="5"/><circle cx="305" cy="312" r="5"/><circle cx="330" cy="300" r="5"/></g>
+            <g fill="#c73e2e"><circle cx="222" cy="228" r="5"/><circle cx="260" cy="238" r="5"/><circle cx="298" cy="228" r="5"/></g>
+            <!-- cookies -->
+            <g><circle cx="105" cy="320" r="34" fill="#d99a55" stroke="#2b1a12" stroke-width="3"/><circle cx="94" cy="308" r="5" fill="#4a2a16"/><circle cx="116" cy="318" r="6" fill="#4a2a16"/><circle cx="100" cy="334" r="4.5" fill="#4a2a16"/></g>
+            <g><circle cx="425" cy="322" r="30" fill="#e8b877" stroke="#2b1a12" stroke-width="3"/><circle cx="415" cy="312" r="4.5" fill="#4a2a16"/><circle cx="436" cy="326" r="5.5" fill="#4a2a16"/><circle cx="420" cy="336" r="4" fill="#4a2a16"/></g>
+            <!-- sparkles -->
+            <g stroke="#c73e2e" stroke-width="4" stroke-linecap="round"><path d="M140 140 v22 M129 151 h22"/><path d="M398 160 v20 M388 170 h20"/><path d="M452 240 v18 M443 249 h18"/></g>
+          </svg>
+        </div></div>
+        <span class="sticker s2">Pickup in Mount Nebo, WV</span>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+  </div>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="wrap">
+      <span class="eyebrow">From the Bakesy storefront</span>
+      <h2>Menu &amp; <em>starting prices</em></h2>
+      <p class="sub">Everything below is listed on The Crafty Cookie&rsquo;s Bakesy storefront. Several cakes are priced by design, so treat these as the starting point &mdash; the final quote comes with your order request on Bakesy.</p>
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab" role="tab" aria-selected="true" data-filter="all">Everything</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="cookies">Cookies</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="cakes">Celebration cakes</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="tiered">Tiered &amp; sheet</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="small">Small &amp; sweet</button>
+      </div>
+      <div class="grid" id="menuGrid"></div>
+      <p class="fineprint">Prices as listed on Bakesy when this concept was researched (31 December 2026) and subject to change. Add 4% for credit-card payment, per the storefront. This page takes no orders and no payment &mdash; every order button goes to Bakesy.</p>
+    </div>
+  </section>
+
+  <!-- COOKIE ESTIMATOR -->
+  <section id="cookies" style="padding-top:0">
+    <div class="wrap">
+      <div class="estimator reveal">
+        <div>
+          <span class="eyebrow" style="color:var(--butter)">Customized sugar cookies</span>
+          <h2>What would a dozen <em style="color:var(--butter)">run you?</em></h2>
+          <p class="sub">Customized sugar cookies are $50 per dozen for 3 designs. Play with the options the storefront lists and see the math before you order.</p>
+          <form id="calc" style="margin-top:1.6rem">
+            <div class="field">
+              <label for="dozens">How many dozen?</label>
+              <select id="dozens">
+                <option value="1">1 dozen</option><option value="2">2 dozen</option>
+                <option value="3">3 dozen (save $5)</option><option value="4">4 dozen (save $5)</option>
+                <option value="5">5 dozen (save $5)</option><option value="6">6 dozen (save $5)</option>
+              </select>
+            </div>
+            <label class="check"><input type="checkbox" id="extraDesigns"><span>Add 2 more designs per dozen <b>(+$5 / dozen)</b></span></label>
+            <label class="check"><input type="checkbox" id="complicated"><span>Complicated designs <b>(+$5 / dozen)</b></span></label>
+            <label class="check"><input type="checkbox" id="rush"><span>Rush order &mdash; less than 2 weeks out <b>(+$10)</b></span></label>
+          </form>
+        </div>
+        <div class="total-box" aria-live="polite">
+          <div class="rows" id="calcRows"></div>
+          <div class="grand"><span>Estimate</span><span id="calcTotal">$50</span></div>
+          <p>Estimate only, built from the storefront&rsquo;s published add-ons. Your confirmed price, deposit, and pickup date are set on Bakesy. Ordering 3 dozen or more saves $5.</p>
+          <a class="btn" href="https://bakesy.shop/b/the-crafty-cookie" target="_blank" rel="noopener">Order cookies on Bakesy ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDERING -->
+  <section id="ordering" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow">Good to know before you order</span>
+      <h2>How ordering <em>works</em></h2>
+      <p class="sub">Straight from the storefront&rsquo;s own notes, so there are no surprises at pickup.</p>
+      <div class="steps">
+        <div class="step reveal"><div class="n">1</div><h3>Request on Bakesy</h3><p>Pick your cake or cookies and send the order request through the Bakesy storefront, ideally at least 2 weeks ahead.</p></div>
+        <div class="step reveal"><div class="n">2</div><h3>Deposit within 48 hours</h3><p>Non-refundable deposits must be paid within 48 hours, or the app automatically deletes the order.</p></div>
+        <div class="step reveal"><div class="n">3</div><h3>Balance a week out</h3><p>Remaining balances must be paid 1 week before your scheduled pickup.</p></div>
+        <div class="step reveal"><div class="n">4</div><h3>Pick up in Mount Nebo</h3><p>Everything is picked up at The Crafty Cookie &mdash; typically on Friday. No delivery, and not open on Saturday.</p></div>
+      </div>
+      <div class="policy">
+        <div class="card reveal">
+          <span class="tag">Timing</span><h3>Plan two weeks ahead</h3>
+          <ul>
+            <li>A $10 rush-order fee applies if you order less than 2 weeks out.</li>
+            <li>Pickup is typically on Friday, unless otherwise decided.</li>
+            <li>Not open on Saturday.</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <span class="tag">Payment</span><h3>Deposits &amp; balances</h3>
+          <ul>
+            <li>Non-refundable deposit due within 48 hours of ordering.</li>
+            <li>Remaining balance due 1 week before pickup.</li>
+            <li>Add 4% for credit-card payment.</li>
+            <li>Save $5 on customized sugar cookies when you order 3 dozen or more.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="padding-top:0">
+    <div class="wrap about">
+      <div class="about-art reveal" aria-hidden="true">
+        <svg viewBox="0 0 460 340" role="img" aria-label="Illustration of mountains, a lake, and a piping bag">
+          <rect x="10" y="10" width="440" height="320" rx="22" fill="#fff6e8"/>
+          <circle cx="372" cy="72" r="30" fill="#f2b33d"/>
+          <path d="M30 240 L140 110 L215 205 L300 95 L430 240 Z" fill="#17453a"/>
+          <path d="M140 110 L168 143 L140 158 L114 142 Z" fill="#fff"/>
+          <path d="M300 95 L326 126 L300 140 L276 124 Z" fill="#fff"/>
+          <path d="M30 240 Q130 218 230 240 T430 240 L430 320 L30 320 Z" fill="#7fb3a3"/>
+          <path d="M70 272 q30-14 60 0 M190 292 q30-14 60 0 M300 268 q30-14 60 0" stroke="#fff6e8" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <!-- piping bag -->
+          <g transform="rotate(24 120 120)">
+            <path d="M120 40 L168 150 Q120 172 72 150 Z" fill="#fff" stroke="#2b1a12" stroke-width="3"/>
+            <path d="M84 118 Q120 134 156 118 L168 150 Q120 172 72 150 Z" fill="#c73e2e"/>
+            <path d="M112 168 h16 l-8 22 Z" fill="#8a8f94"/>
+          </g>
+          <path d="M150 205 c-6-12-27-10-27 3 0 11 15 18 27 27 12-9 27-16 27-27 0-13-21-15-27-3Z" fill="#c73e2e"/>
+        </svg>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Meet the baker</span>
+        <p class="quote">&ldquo;Mother, wife, Mimi, sugar artist. I love to travel and explore, and enjoy the outdoors.&rdquo;</p>
+        <p class="sub">That&rsquo;s how the baker behind The Crafty Cookie introduces herself on her storefront &mdash; a family-first sugar artist working out of Mount Nebo, in West Virginia&rsquo;s Mountain Lakes region, where local readers voted the bakery a 2025 Best of West Virginia regional winner.</p>
+        <div class="chips">
+          <span class="chip">Sugar artist</span><span class="chip">Mount Nebo, WV</span>
+          <span class="chip">Mountain Lakes region</span><span class="chip">Made to order</span>
+          <span class="chip">Pickup only</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT / CTA -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="visit reveal">
+        <div>
+          <span class="eyebrow" style="color:var(--butter)">Ready when you are</span>
+          <h2>Your date, your design, <em style="color:var(--butter)">her piping bag.</em></h2>
+          <p>Browse the full storefront, check the current listings, and send your order request on Bakesy. Remember the two-week rule of thumb &mdash; and that pickup is typically Friday.</p>
+          <div class="hero-cta">
+            <a class="btn" href="https://bakesy.shop/b/the-crafty-cookie" target="_blank" rel="noopener">Order on Bakesy ↗</a>
+            <a class="btn ghost" style="color:#fff;border-color:#fff" href="https://www.facebook.com/thecraftycookie72" target="_blank" rel="noopener">Facebook @thecraftycookie72 ↗</a>
+          </div>
+        </div>
+        <div>
+          <div class="fact"><b>Where</b>Mount Nebo, West Virginia (Nicholas County)</div>
+          <div class="fact"><b>Pickup</b>Typically Friday · not open Saturday · no delivery</div>
+          <div class="fact"><b>Lead time</b>2 weeks or more avoids the $10 rush fee</div>
+          <div class="fact"><b>Recognition</b>Best of West Virginia 2025 — Mountain Lakes Bakery, regional winner</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <b style="font-family:var(--serif);color:var(--ink)">The Crafty Cookie</b> · Mount Nebo, West Virginia<br>
+      Unofficial design concept. Not affiliated with The Crafty Cookie.<br>
+      All ordering, pricing confirmation, and payment happen on Bakesy.
+    </div>
+    <div>
+      <a href="https://bakesy.shop/b/the-crafty-cookie" target="_blank" rel="noopener">Bakesy storefront ↗</a><br>
+      <a href="https://www.facebook.com/thecraftycookie72" target="_blank" rel="noopener">Facebook @thecraftycookie72 ↗</a><br>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const BAKESY="https://bakesy.shop/b/the-crafty-cookie";
+const MENU=[
+ {cat:"cookies",tag:"Customized sugar cookies",name:"Sugar Cookies by the Dozen",desc:"$50 per dozen for 3 designs. Add $5 per dozen for 2 more designs, $5 per dozen for complicated designs, and save $5 on 3 dozen or more.",price:"$50",unit:"/ dozen"},
+ {cat:"cookies",tag:"Cookie cake",name:"Number / Letter Cookie Cake",desc:"$70 for 1 letter or number. Add $40 for double digits, and $5 for live flowers per digit or letter.",price:"from $70",unit:""},
+ {cat:"cakes",tag:"Decorated cake",name:"6″ 3-Layer Decorated Cake",desc:"Price depends on design.",price:"$75",unit:""},
+ {cat:"cakes",tag:"Decorated cake",name:"8″ 3-Layer Decorated Cake",desc:"Price depends on design.",price:"from $85",unit:""},
+ {cat:"cakes",tag:"Decorated cake",name:"10″ 3-Layer Cake",desc:"Price varies by difficulty.",price:"from $95",unit:""},
+ {cat:"cakes",tag:"Heart cake",name:"6″ Two-Layer Heart Cake",desc:"A heart-shaped two-layer cake, decorated to order.",price:"$70",unit:""},
+ {cat:"cakes",tag:"Heart cake",name:"6″ Vintage 3-Layer Heart Cake",desc:"Vintage-style piping on a three-layer heart cake.",price:"$80",unit:""},
+ {cat:"cakes",tag:"Heart cake",name:"8″ 3-Layer Vintage Heart Cake",desc:"The larger vintage heart, three layers.",price:"from $95",unit:""},
+ {cat:"cakes",tag:"Specialty",name:"Lemon Blueberry Cake (8″)",desc:"As listed on the storefront.",price:"$95",unit:""},
+ {cat:"cakes",tag:"Specialty",name:"Chocolate Oreo / Candy Cake",desc:"6″ 3-layer $75 · 8″ 3-layer $85. Chocolate Oreo or candy of choice.",price:"$75–$85",unit:""},
+ {cat:"cakes",tag:"Specialty",name:"Barrel Cakes",desc:"6″ $100 (price depends on the beverages on top) · 8″ from $125 · 10″ $140, cake only, alcohol not included. 10″ working fillable barrel cake $200.",price:"$100–$200",unit:""},
+ {cat:"cakes",tag:"Specialty",name:"Two-Tier Stacked Book Cake",desc:"A stacked book design across two tiers.",price:"$135",unit:""},
+ {cat:"tiered",tag:"Tiered",name:"2-Tier 6″ + 8″ Cake",desc:"Price depends on design and size.",price:"from $140",unit:""},
+ {cat:"tiered",tag:"Tiered",name:"2-Tier 8″ + 10″ Cake",desc:"Price depends on design and size.",price:"from $180",unit:""},
+ {cat:"tiered",tag:"Tiered",name:"3-Tier 6″, 8″, 10″ Cake",desc:"The full three-tier celebration cake.",price:"from $285",unit:""},
+ {cat:"tiered",tag:"Sheet cake",name:"9×13 Single-Layer Cake",desc:"Add $20 for a double layer.",price:"$70",unit:""},
+ {cat:"tiered",tag:"Sheet cake",name:"½ Sheet Cake, Single Layer",desc:"Starting price as listed.",price:"from $85",unit:""},
+ {cat:"tiered",tag:"Sheet cake",name:"Full Sheet Cake, Single Layer",desc:"Add a second layer for $40.",price:"from $115",unit:""},
+ {cat:"tiered",tag:"Sheet cake",name:"Wedge Cake, 16″",desc:"Approximately 30 servings.",price:"$75",unit:""},
+ {cat:"small",tag:"Small & sweet",name:"First-Birthday Smash Cake",desc:"4″, 4-layer smash cake. Price depends on design.",price:"$35",unit:""},
+ {cat:"small",tag:"Small & sweet",name:"Bento Boxes",desc:"Starting price as listed on the storefront.",price:"from $55",unit:""}
+];
+const grid=document.getElementById('menuGrid');
+function render(filter){
+  grid.innerHTML=MENU.filter(m=>filter==='all'||m.cat===filter).map(m=>`
+    <article class="card">
+      <span class="tag">${m.tag}</span><h3>${m.name}</h3><p>${m.desc}</p>
+      <div class="price"><b>${m.price}<small style="font-size:.8rem;color:var(--cocoa)"> ${m.unit}</small></b>
+      <a href="${BAKESY}" target="_blank" rel="noopener" aria-label="Order ${m.name} on Bakesy">Order ↗</a></div>
+    </article>`).join('');
+}
+render('all');
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected','false'));
+  t.setAttribute('aria-selected','true');render(t.dataset.filter);
+}));
+/* marquee */
+const words=["Custom sugar cookies","Heart cakes","Tiered celebration cakes","Number & letter cookie cakes","Bento boxes","Smash cakes","Mount Nebo, West Virginia","Pickup typically Friday"];
+const seq=words.map(w=>`<span>${w} ✦</span>`).join('');
+document.getElementById('marquee').innerHTML=seq+seq;
+/* estimator */
+const $=id=>document.getElementById(id);
+function calc(){
+  const d=+$('dozens').value, rows=[]; let total=50*d;
+  rows.push([`${d} dozen × $50 (3 designs)`,`$${50*d}`]);
+  if($('extraDesigns').checked){total+=5*d;rows.push([`2 more designs × ${d} dozen`,`+$${5*d}`]);}
+  if($('complicated').checked){total+=5*d;rows.push([`Complicated designs × ${d} dozen`,`+$${5*d}`]);}
+  if(d>=3){total-=5;rows.push([`3+ dozen saving`,`−$5`]);}
+  if($('rush').checked){total+=10;rows.push([`Rush order (under 2 weeks)`,`+$10`]);}
+  $('calcRows').innerHTML=rows.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');
+  $('calcTotal').textContent='$'+total;
+}
+document.getElementById('calc').addEventListener('change',calc);calc();
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
